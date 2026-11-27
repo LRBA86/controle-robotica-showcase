@@ -4,18 +4,19 @@ Projeto mecânico e visual de um controle portátil de alta densidade de comando
 
 ![Giro de 360° do controle](media/giro.gif)
 
-[Assista à demonstração completa](media/demonstracao.mp4): giro de 360°, vista explodida e remontagem.
+[Assista à demonstração completa](media/demonstracao.mp4): giro de 360°, vista explodida e remontagem. O GIF e o vídeo são da versão anterior do protótipo; as imagens abaixo mostram a versão atual.
 
-> **Status:** projeto mecânico e visual concluído em CAD. Agora está na fase de protótipo: a versão atual do modelo recebe módulos prontos numa placa principal provisória, e a elétrica e o firmware seguem em desenvolvimento.
+> **Status (27/11/2026):** o protótipo está pronto para imprimir. A carcaça e a tampa foram divididas para uma impressora de mesa de 220 mm, os encaixes e as colisões foram conferidos peça a peça, e os gabaritos de colagem dos acabamentos estão prontos. A elétrica e o firmware seguem em desenvolvimento.
 
 ## Destaques
 
 | Área | O que o projeto reúne |
 |---|---|
 | Comandos analógicos | 2 joysticks de 3 eixos, 2 gimbals e 6 potenciômetros |
-| Comandos digitais | 10 toggles M6, 10 botões, 4 balancins de trim e seletor rotativo de 7 posições |
+| Comandos digitais | 10 toggles de rádio (8 longos na borda e no painel, 2 curtos nas laterais), 10 botões, 4 balancins de trim e seletor rotativo de 7 posições |
 | Segurança | Botão de emergência físico, com guarda contra acionamento acidental |
-| Rádio | Dois links independentes, sendo um interno e um módulo removível |
+| Rádio | Dois links independentes: um interno de 2,4 GHz, numa placa própria de dupla face, e um módulo removível |
+| Acabamento | Carcaça preta, molduras e anéis brancos, alavancas, roscas e porcas cromadas |
 | Energia | 2 células 21700 em série, com BMS, carga pelo USB-C, porta de acesso na tampa e interruptor geral |
 | Conectividade | USB-C de painel na borda frontal (carga e joystick USB no PC) e conector circular de expansão |
 | Ergonomia | Grips de TPU, botões traseiros, ponto único de alça no centro de massa e vibração nas empunhaduras |
@@ -63,6 +64,24 @@ Para montar o primeiro protótipo à mão, o modelo ganhou uma versão própria.
 - **Fixação:** os pontos que são desmontados recebem insertos de latão aplicados a quente e parafusos Torx, com só duas pontas de chave no controle todo.
 
 ![Borda inferior com o interruptor geral](media/11_borda_inferior.png)
+
+## Pronto para imprimir
+
+![Peças impressas em vista explodida](media/13_pecas_impressas.png)
+
+A carcaça de 250 × 195 mm não cabe numa mesa de impressão de 220 mm, então foi dividida:
+
+- **Carcaça em 3 peças** (centro e duas laterais) e **tampa traseira em 3 peças**, com as emendas desencontradas para uma amarrar a outra.
+- **Encaixes discretos:** lingueta e ranhura contínuas com folga de 0,15 mm e abas internas parafusadas. Por fora, só a linha da emenda aparece.
+- **Checagem de colisões:** cada peça impressa foi cruzada com todos os componentes do modelo. A revisão final achou e corrigiu sobras de material sobre a placa de desenvolvimento, uma película no furo do USB-C e a janela das molduras dos botões, que estava 0,2 mm justa.
+- **Acabamentos brancos colados:** anéis dos joysticks e potenciômetros, molduras dos botões, quadros dos gimbals e moldura da tela são impressos à parte e colados no painel. Para cada tipo há um **gabarito de colagem** impresso. Ele encaixa no furo do painel, centra o acabamento com 0,15 mm de folga e o pressiona enquanto a cola seca.
+- Grips em TPU, demais peças em ASA.
+
+### Toggles laterais
+
+Os toggles curtos das laterais ficam em rebaixos aprofundados. Assim a alavanca não passa da largura de 250 mm, e a porca cromada fica escondida dentro do rebaixo.
+
+![Toggle lateral no rebaixo](media/12_toggles_laterais.png)
 
 ## Desafios de projeto
 
