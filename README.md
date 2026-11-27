@@ -4,7 +4,7 @@ Projeto mecânico e visual de um controle portátil de alta densidade de comando
 
 ![Giro de 360° do controle](media/giro.gif)
 
-[Assista à demonstração completa](media/demonstracao.mp4): giro de 360°, vista explodida e remontagem. O GIF e o vídeo são da versão anterior do protótipo; as imagens abaixo mostram a versão atual.
+[Assista à demonstração completa](media/demonstracao.mp4): giro de 360°, vista explodida e remontagem.
 
 > **Status (27/11/2026):** o protótipo está pronto para imprimir. A carcaça e a tampa foram divididas para uma impressora de mesa de 220 mm, os encaixes e as colisões foram conferidos peça a peça, e os gabaritos de colagem dos acabamentos estão prontos. A elétrica e o firmware seguem em desenvolvimento.
 
@@ -77,6 +77,10 @@ A carcaça de 250 × 195 mm não cabe numa mesa de impressão de 220 mm, então 
 - **Acabamentos brancos colados:** anéis dos joysticks e potenciômetros, molduras dos botões, quadros dos gimbals e moldura da tela são impressos à parte e colados no painel. Para cada tipo há um **gabarito de colagem** impresso. Ele encaixa no furo do painel, centra o acabamento com 0,15 mm de folga e o pressiona enquanto a cola seca.
 - Grips em TPU, demais peças em ASA.
 
+![Gabaritos de colagem (vermelho) sobre o painel](media/14_gabaritos.png)
+
+*Gabaritos de colagem em vermelho, posicionados sobre os acabamentos. Há um gabarito por tipo de acabamento, e o mesmo serve às peças iguais: por isso o outro anel de joystick aparece branco, sem gabarito.*
+
 ### Toggles laterais
 
 Os toggles curtos das laterais ficam em rebaixos aprofundados. Assim a alavanca não passa da largura de 250 mm, e a porca cromada fica escondida dentro do rebaixo.
@@ -119,7 +123,7 @@ O levantamento dos sinais mostrou de 31 a 39 entradas digitais, conforme o tipo 
 
 ### Animação gerada por script
 
-O vídeo foi produzido com scripts na API do Fusion 360, que posicionam peças e câmera a cada quadro e restauram o modelo ao final. Nesta atualização, os 228 quadros da versão de protótipo foram capturados direto da área de trabalho do Fusion em 720p, em lotes curtos para não travar o programa.
+O vídeo foi produzido com scripts na API do Fusion 360, que posicionam peças e câmera a cada quadro e restauram o modelo ao final. Nesta atualização, os 228 quadros da versão pronta para imprimir foram capturados direto da área de trabalho do Fusion em 720p, em lotes curtos para não travar o programa.
 
 ## Ferramentas
 
