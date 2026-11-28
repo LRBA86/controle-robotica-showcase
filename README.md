@@ -97,11 +97,12 @@ A largura da carcaça foi limitada a 250 mm. O layout precisou acomodar todos os
 
 As transições foram refinadas com base em revisão visual detalhada.
 
-| Chanfro dos toggles | Rebaixo lateral |
+| Toggles da borda | Rebaixo lateral |
 |---|---|
-| ![Chanfro](media/05_chanfro_toggles.png) | ![Rebaixo](media/06_rebaixo_lateral.png) |
+| ![Toggles da borda](media/05_chanfro_toggles.png) | ![Rebaixo](media/06_rebaixo_lateral.png) |
 
 - As placas dos toggles deixaram de parecer peças aplicadas e passaram a ter cantos arredondados e transição contínua com a carcaça.
+- Os toggles são do tipo usado em rádios Taranis, com alavanca, rosca e porca cromadas.
 - Os toggles foram redistribuídos em espaçamento uniforme de 12,5 mm.
 - Os rebaixos laterais foram remodelados para que as paredes sigam contínuas até a curva da carcaça.
 - Os balancins ganharam acabamento fosco, setas em baixo relevo e divisão central.
