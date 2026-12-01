@@ -78,6 +78,7 @@ A carcaça de 250 × 195 mm não cabe numa mesa de impressão de 220 mm, então 
   - Abas internas parafusadas completam a união.
 - **Checagem de colisões:** cada peça impressa foi cruzada com todos os componentes do modelo. A revisão final achou e corrigiu sobras de material sobre a placa de desenvolvimento, uma película no furo do USB-C e a janela das molduras dos botões, que estava 0,2 mm justa.
 - **Acabamentos brancos colados:** anéis dos joysticks e potenciômetros, molduras dos botões, quadros dos gimbals e moldura da tela são impressos à parte e colados no painel. Para cada tipo há um **gabarito de colagem** impresso. Ele encaixa no furo do painel, centra o acabamento com 0,15 mm de folga e o pressiona enquanto a cola seca.
+- **Faces visíveis planas na mesa:** a guarda do botão de emergência, o compartimento da bateria, a baia do módulo de rádio e os pés são impressos à parte e colados depois. O encaixe é feito com cavilhas de filamento de 1,75 mm ou com uma aba na boca da peça. Assim o painel e o piso da tampa imprimem inteiros apoiados na mesa, sem suporte.
 - Grips em TPU, demais peças em ASA.
 
 ![Gabaritos de colagem (vermelho) sobre o painel](media/14_gabaritos.png)
