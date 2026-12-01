@@ -72,7 +72,10 @@ Para montar o primeiro protótipo à mão, o modelo ganhou uma versão própria.
 A carcaça de 250 × 195 mm não cabe numa mesa de impressão de 220 mm, então foi dividida:
 
 - **Carcaça em 3 peças** (centro e duas laterais) e **tampa traseira em 3 peças**, com as emendas desencontradas para uma amarrar a outra.
-- **Encaixes discretos:** lingueta e ranhura contínuas com folga de 0,15 mm e abas internas parafusadas. Por fora, só a linha da emenda aparece.
+- **Encaixes discretos, testados na impressora:** as folgas saíram de corpos de prova impressos em escala.
+  - Nas paredes, impressas em pé, fica lingueta e ranhura com 0,025 mm por lado.
+  - No painel e no piso da tampa, impressos deitados, a lingueta não imprimia bem e virou uma **meia-madeira chanfrada**. Ela imprime sem suporte, e por fora a emenda aparece só como um "V" fino de 0,4 mm.
+  - Abas internas parafusadas completam a união.
 - **Checagem de colisões:** cada peça impressa foi cruzada com todos os componentes do modelo. A revisão final achou e corrigiu sobras de material sobre a placa de desenvolvimento, uma película no furo do USB-C e a janela das molduras dos botões, que estava 0,2 mm justa.
 - **Acabamentos brancos colados:** anéis dos joysticks e potenciômetros, molduras dos botões, quadros dos gimbals e moldura da tela são impressos à parte e colados no painel. Para cada tipo há um **gabarito de colagem** impresso. Ele encaixa no furo do painel, centra o acabamento com 0,15 mm de folga e o pressiona enquanto a cola seca.
 - Grips em TPU, demais peças em ASA.
