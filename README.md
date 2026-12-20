@@ -6,7 +6,7 @@ Projeto mecânico e visual de um controle portátil de alta densidade de comando
 
 [Assista à demonstração completa](media/demonstracao.mp4): giro de 360°, vista explodida e remontagem.
 
-> **Status (27/11/2026):** o protótipo está pronto para imprimir. A carcaça e a tampa foram divididas para uma impressora de mesa de 220 mm, os encaixes e as colisões foram conferidos peça a peça, e os gabaritos de colagem dos acabamentos estão prontos. A elétrica e o firmware seguem em desenvolvimento.
+> **Status (19/12/2026):** o protótipo está em montagem. As primeiras peças impressas mostraram o que precisava mudar, e o modelo já recebeu as correções, como o interruptor geral recuado e o suporte de bateria parafusado. As peças revisadas ainda serão reimpressas. A elétrica e o firmware seguem em desenvolvimento.
 
 ## Destaques
 
@@ -17,7 +17,7 @@ Projeto mecânico e visual de um controle portátil de alta densidade de comando
 | Segurança | Botão de emergência físico, com guarda contra acionamento acidental |
 | Rádio | Dois links independentes: um interno de 2,4 GHz, numa placa própria de dupla face, e um módulo removível |
 | Acabamento | Carcaça preta, molduras e anéis brancos, alavancas, roscas e porcas cromadas |
-| Energia | 2 células 21700 em série, com BMS, carga pelo USB-C, porta de acesso na tampa e interruptor geral |
+| Energia | 2 células 18650 em série, removíveis, num suporte com molas parafusado na tampa, com BMS, carga pelo USB-C, porta de acesso e interruptor geral recuado |
 | Conectividade | USB-C de painel na borda frontal (carga e joystick USB no PC) e conector circular de expansão |
 | Ergonomia | Grips de TPU, botões traseiros, ponto único de alça no centro de massa e vibração nas empunhaduras |
 
@@ -60,10 +60,25 @@ Para montar o primeiro protótipo à mão, o modelo ganhou uma versão própria.
 
 - **Acesso de desenvolvimento:** uma tampa na borda frontal abre para baixo, como um capô, e dá acesso às portas USB da placa de desenvolvimento e ao conector de gravação, sem abrir a tampa traseira. Ela gira em pinos impressos na própria peça e fecha com um parafuso.
 - **USB-C de painel na frente:** a porta de uso final carrega a bateria e faz o controle aparecer no PC como joystick USB. Ela fica separada das ligações de desenvolvimento. O furo segue o contorno do encaixe do conector, com rebaixo interno para as travas.
-- **Interruptor geral:** o jack de trainer saiu e deu lugar a um interruptor tipo gangorra, na borda inferior, ao lado do conector circular.
+- **Interruptor geral:** o jack de trainer saiu e deu lugar a um interruptor tipo gangorra, na borda inferior, ao lado do conector circular. Ele fica num rebaixo, para não ser desligado sem querer.
 - **Fixação:** os pontos que são desmontados recebem insertos de latão aplicados a quente e parafusos Torx, com só duas pontas de chave no controle todo.
 
 ![Borda inferior com o interruptor geral](media/11_borda_inferior.png)
+
+## Correções da montagem
+
+Montar a primeira versão impressa mostrou problemas que o modelo na tela não deixava ver.
+
+| Interruptor recuado | Suporte de bateria |
+|---|---|
+| ![Interruptor geral no rebaixo](media/15_nicho_interruptor.png) | ![Suporte de bateria na tampa, visto por dentro](media/16_suporte_bateria.png) |
+
+- **Interruptor geral:** o controle é usado pendurado no pescoço, e o corpo do operador podia encostar na tecla e desligar tudo. O interruptor agora fica em pé, num rebaixo de 7,5 mm, com a mesma ideia dos toggles laterais. O conector circular foi 10 mm para o lado para abrir espaço.
+- **Bateria:** as células ficavam soltas no compartimento. Um suporte comercial de duas células 18650, com molas, passa a ser parafusado numa travessa impressa na própria tampa. As células continuam removíveis pela porta, e o BMS fica do lado de dentro.
+- **USB-C e antena:** os furos desceram 10,5 mm, porque os conectores batiam no suporte da tela.
+- **Pontos que quebraram:** a dobradiça da tampa frontal e as quatro abas que unem as laterais ganharam mais material.
+
+*O interruptor aparece como um bloco simplificado, até a peça real ser medida.*
 
 ## Pronto para imprimir
 
@@ -129,7 +144,7 @@ O levantamento dos sinais mostrou de 31 a 39 entradas digitais, conforme o tipo 
 
 ### Animação gerada por script
 
-O vídeo foi produzido com scripts na API do Fusion 360, que posicionam peças e câmera a cada quadro e restauram o modelo ao final. Nesta atualização, os 228 quadros da versão pronta para imprimir foram capturados direto da área de trabalho do Fusion em 720p, em lotes curtos para não travar o programa.
+O vídeo foi produzido com scripts na API do Fusion 360, que posicionam peças e câmera a cada quadro e restauram o modelo ao final. Nesta atualização, os 228 quadros foram capturados direto da área de trabalho do Fusion em 720p, em lotes curtos para não travar o programa.
 
 ## Ferramentas
 
