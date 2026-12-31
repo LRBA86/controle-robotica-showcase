@@ -21,6 +21,61 @@ Projeto mecânico e visual de um controle portátil de alta densidade de comando
 | Conectividade | USB-C de painel na borda frontal (carga e joystick USB no PC) e conector circular de expansão |
 | Ergonomia | Grips de TPU, botões traseiros, ponto único de alça no centro de massa e vibração nas empunhaduras |
 
+## Etapas do projeto
+
+| # | Etapa | Situação |
+|---|---|---|
+| 1 | Conceito e requisitos | Concluída |
+| 2 | Projeto mecânico no Fusion 360 | Concluída |
+| 3 | Preparação para impressão | Concluída |
+| 4 | Primeiro protótipo impresso e montado | Concluída |
+| 5 | Correções da montagem e versão compacta | Concluída |
+| 6 | Placa principal roteada (revisão r3) | Concluída |
+| 7 | Fabricação da placa e testes de bancada | Próxima |
+| 8 | Reimpressão das peças revisadas e firmware completo | Depois |
+
+### 1. Conceito e requisitos
+
+O ponto de partida foi a lista de comandos que um operador precisa em campo: 2 joysticks de 3 eixos, 2 gimbals, 6 potenciômetros, 10 toggles, 10 botões e um botão de emergência físico, tudo num corpo portátil. O levantamento dos sinais deu de 31 a 39 entradas digitais. Por isso, um terceiro expansor de E/S entrou no projeto antes de qualquer peça existir. Um STM32H7 fica no centro, com dois links de rádio de 2,4 GHz independentes.
+
+### 2. Projeto mecânico no Fusion 360
+
+O controle inteiro foi modelado com os componentes reais: carcaça, comandos, placas e bateria. Cada versão passou por checagem de interferência entre as peças e pelos envelopes de movimento de joysticks e gimbals. O centro de massa foi calculado para decidir onde prender a alça.
+
+[![Prévia do episódio 1: o projeto](media/20_ep01_previa.gif)](media/20_ep01_projeto.mp4)
+
+[Episódio 1 · O projeto](media/20_ep01_projeto.mp4) (45 s): o desafio, a arquitetura e como o projeto foi conduzido.
+
+### 3. Preparação para impressão
+
+A carcaça foi dividida em peças para caber numa mesa de 220 mm, com encaixes cujas folgas saíram de corpos de prova impressos (0,025 mm por lado). Cada peça foi cruzada com todos os componentes do modelo antes de ir para a impressora, e os acabamentos brancos ganharam gabaritos de colagem.
+
+### 4. Primeiro protótipo impresso e montado
+
+As peças foram impressas em ASA, em 23 horas, com insertos de latão para os parafusos e marcações em relevo direto na peça. Depois vieram a montagem e a instalação dos componentes frontais. O protótipo não tem acabamento, porque o objetivo era validar encaixes, espaço interno e montagem.
+
+[![Prévia do episódio 2: a primeira impressão](media/21_ep02_previa.gif)](media/21_ep02_impressao.mp4)
+
+[Episódio 2 · A primeira impressão](media/21_ep02_impressao.mp4) (56 s): do CAD para a bancada.
+
+| Peças impressas | Componentes |
+|---|---|
+| ![Peças impressas da carcaça e da tampa](media/22_impressao_foto_01.jpg) | ![Componentes antes da montagem](media/23_impressao_foto_05.jpg) |
+| **Frente montada** | **Por dentro** |
+| ![Frente do protótipo montada](media/24_impressao_foto_06.jpg) | ![Interior do protótipo com os componentes frontais](media/25_impressao_foto_08.jpg) |
+
+### 5. Correções da montagem e versão compacta
+
+O protótipo mostrou o que a tela não mostrava: o interruptor geral podia ser desligado pelo corpo do operador, as células da bateria ficavam soltas e alguns pontos quebraram. Tudo foi corrigido no modelo. Em seguida, o controle ficou 16 mm mais estreito (234 mm), e uma revisão de design abriu folgas, fechou a guarda da emergência e melhorou a troca de calor do rádio. Os detalhes estão em [Correções da montagem](#correções-da-montagem) e [Versão compacta](#versão-compacta).
+
+### 6. Placa principal roteada
+
+A placa principal foi desenhada no KiCad a partir do espaço do modelo 3D e chegou à revisão r3, sem erros na checagem de regras. O firmware já reage ao botão de emergência. Os detalhes estão em [Eletrônica em desenvolvimento](#eletrônica-em-desenvolvimento).
+
+### Próximos passos
+
+Gerar os arquivos de fabricação da placa, montar e testar na bancada, e reimprimir as peças revisadas.
+
 ## O controle
 
 ![Controle montado](media/01_controle.png)
@@ -171,7 +226,7 @@ O levantamento dos sinais mostrou de 31 a 39 entradas digitais, conforme o tipo 
 
 ### Animação gerada por script
 
-O vídeo foi produzido com scripts na API do Fusion 360, que posicionam peças e câmera a cada quadro e restauram o modelo ao final. Nesta atualização, os 228 quadros foram capturados direto da área de trabalho do Fusion em 720p, em lotes curtos para não travar o programa.
+O vídeo de demonstração do topo da página foi produzido com scripts na API do Fusion 360, que posicionam peças e câmera a cada quadro e restauram o modelo ao final. Nesta atualização, os 228 quadros foram capturados direto da área de trabalho do Fusion em 720p, em lotes curtos para não travar o programa.
 
 ## Ferramentas
 
