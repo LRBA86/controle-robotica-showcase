@@ -1,12 +1,12 @@
 # Controle para robótica e drones
 
-Projeto mecânico e visual de um controle portátil de alta densidade de comandos, pensado para operar robôs e drones em campo. A carcaça tem 250 × 195 mm, com uma versão compacta de 234 mm, e reúne joysticks de 3 eixos, gimbals, botão de emergência físico, tela de 4,3" e dois links de rádio.
+Projeto mecânico e visual de um controle portátil de alta densidade de comandos, pensado para operar robôs e drones em campo. A carcaça tem 234 × 195 mm na versão atual, compacta (a primeira tinha 250 mm), e reúne joysticks de 3 eixos, gimbals, botão de emergência físico, tela de 4,3" e dois links de rádio.
 
 ![Giro de 360° do controle](media/giro.gif)
 
-[Assista à demonstração completa](media/demonstracao.mp4): giro de 360°, vista explodida e remontagem.
+[Assista à demonstração completa](media/demonstracao.mp4): giro de 360°, vista explodida e remontagem da versão de 234 mm.
 
-> **Status (19/12/2026):** o protótipo está em montagem. As primeiras peças impressas mostraram o que precisava mudar, e o modelo já recebeu as correções, como o interruptor geral recuado e o suporte de bateria parafusado. As peças revisadas ainda serão reimpressas. A elétrica e o firmware seguem em desenvolvimento.
+> **Status (31/12/2026):** o primeiro protótipo impresso serviu para testar os comandos. O modelo ficou mais compacto, com 234 mm, e recebeu as correções vistas na montagem. As peças revisadas serão reimpressas. A placa principal está roteada (revisão r3), e o firmware já reage ao botão de emergência.
 
 ## Destaques
 
@@ -32,6 +32,20 @@ Projeto mecânico e visual de um controle portátil de alta densidade de comando
 ## Vista explodida
 
 ![Vista explodida](media/04_vista_explodida.png)
+
+## Eletrônica em desenvolvimento
+
+![Placa principal do protótipo, revisão r3](media/19_placa_principal.png)
+
+O protótipo usa uma placa principal própria, de duas camadas, desenhada no KiCad para encaixar no espaço do controle.
+
+- **Arquitetura:** a placa do microcontrolador encaixa por soquetes torneados, e três reguladores step-down vão soldados por pinos. Os módulos prontos (expansores de E/S, conversores analógicos externos, GPS, amplificador, BMS e link de rádio) ligam por chicote em conectores JST-PH. Cada conector tem a referência e a função na serigrafia.
+- **Montagem à mão:** componentes SMD 0805 ou maiores e conectores de furo passante.
+- **Encaixe mecânico:** o contorno, os furos e a posição dos conectores saem do modelo 3D. O STEP de cada revisão volta para o Fusion, onde a placa é cruzada com as peças vizinhas.
+- **Roteamento:** autorroteador e scripts próprios, como um roteador em grade para as ligações que sobraram e vias de costura do terra. A checagem de regras não aponta erros nem ligações faltando.
+- **Revisão r3:** as trilhas de energia ficaram mais largas, e a maior queda de tensão calculada caiu de 179 para 70 mV. O par USB passou a atravessar a proteção contra descargas antes de seguir ao microcontrolador.
+- **Botão de emergência:** um contato corta a alimentação do rádio direto no hardware, sem depender do firmware. O outro avisa o processador. O firmware já reage ao STOP e tem um comando ARM para voltar a operar.
+- **Próximos passos:** gerar os arquivos de fabricação e testar na bancada.
 
 ## Arquitetura prevista
 
@@ -82,7 +96,7 @@ Montar a primeira versão impressa mostrou problemas que o modelo na tela não d
 
 ## Versão compacta
 
-Depois do primeiro teste dos comandos, o controle ganhou uma versão 16 mm mais estreita, com 234 mm. O leiaute é o mesmo. As paredes laterais entraram 8 mm de cada lado, e os comandos da borda foram reacomodados. A largura foi escolhida para manter as emendas e as peças centrais já testadas, e assim só as laterais precisaram ser refeitas.
+Depois do primeiro teste dos comandos, o controle ganhou uma versão 16 mm mais estreita, com 234 mm. O leiaute é o mesmo. As paredes laterais entraram 8 mm de cada lado, e os comandos da borda foram reacomodados. Os giros, a vista explodida e as fotos da página já mostram esta versão; as imagens de interior, tampa frontal, peças soltas, gabaritos e suporte de bateria são da versão de 250 mm, onde nada mudou. A largura foi escolhida para manter as emendas e as peças centrais já testadas, e assim só as laterais precisaram ser refeitas.
 
 | Versão de 234 mm | Guarda da emergência |
 |---|---|
@@ -97,7 +111,7 @@ Depois do primeiro teste dos comandos, o controle ganhou uma versão 16 mm mais 
 
 ![Peças impressas em vista explodida](media/13_pecas_impressas.png)
 
-A carcaça de 250 × 195 mm não cabe numa mesa de impressão de 220 mm, então foi dividida:
+A carcaça, com 234 mm de largura (250 mm na primeira versão), não cabe numa mesa de impressão de 220 mm, então foi dividida:
 
 - **Carcaça em 3 peças** (centro e duas laterais) e **tampa traseira em 3 peças**, com as emendas desencontradas para uma amarrar a outra.
 - **Encaixes discretos, testados na impressora:** as folgas saíram de corpos de prova impressos em escala.
@@ -116,15 +130,15 @@ A carcaça de 250 × 195 mm não cabe numa mesa de impressão de 220 mm, então 
 
 ### Toggles laterais
 
-Os toggles curtos das laterais ficam em rebaixos aprofundados. Assim a alavanca não passa da largura de 250 mm, e a porca cromada fica escondida dentro do rebaixo.
+Os toggles curtos das laterais ficam em rebaixos aprofundados. Assim a alavanca não passa da largura da carcaça, e a porca cromada fica escondida dentro do rebaixo.
 
 ![Toggle lateral no rebaixo](media/12_toggles_laterais.png)
 
 ## Desafios de projeto
 
-### Densidade de comandos em 250 mm
+### Densidade de comandos em 250 mm, e depois em 234
 
-A largura da carcaça foi limitada a 250 mm. O layout precisou acomodar todos os comandos, os envelopes de movimento e a eletrônica interna, com checagens de interferência entre os componentes.
+A largura da carcaça foi limitada a 250 mm e, na versão compacta, a 234 mm. O layout precisou acomodar todos os comandos, os envelopes de movimento e a eletrônica interna, com checagens de interferência entre os componentes.
 
 ### Superfícies e acabamento
 
