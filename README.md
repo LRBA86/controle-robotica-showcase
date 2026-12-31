@@ -1,6 +1,6 @@
 # Controle para robótica e drones
 
-Projeto mecânico e visual de um controle portátil de alta densidade de comandos, pensado para operar robôs e drones em campo. A carcaça tem 250 × 195 mm e reúne joysticks de 3 eixos, gimbals, botão de emergência físico, tela de 4,3" e dois links de rádio.
+Projeto mecânico e visual de um controle portátil de alta densidade de comandos, pensado para operar robôs e drones em campo. A carcaça tem 250 × 195 mm, com uma versão compacta de 234 mm, e reúne joysticks de 3 eixos, gimbals, botão de emergência físico, tela de 4,3" e dois links de rádio.
 
 ![Giro de 360° do controle](media/giro.gif)
 
@@ -79,6 +79,19 @@ Montar a primeira versão impressa mostrou problemas que o modelo na tela não d
 - **Pontos que quebraram:** a dobradiça da tampa frontal e as quatro abas que unem as laterais ganharam mais material.
 
 *O interruptor aparece como um bloco simplificado, até a peça real ser medida.*
+
+## Versão compacta
+
+Depois do primeiro teste dos comandos, o controle ganhou uma versão 16 mm mais estreita, com 234 mm. O leiaute é o mesmo. As paredes laterais entraram 8 mm de cada lado, e os comandos da borda foram reacomodados. A largura foi escolhida para manter as emendas e as peças centrais já testadas, e assim só as laterais precisaram ser refeitas.
+
+| Versão de 234 mm | Guarda da emergência |
+|---|---|
+| ![Versão compacta de 234 mm](media/17_compacto_234.png) | ![Guarda do botão de emergência](media/18_guarda_emergencia.png) |
+
+- **Avaliação do design:** a revisão aproveitou a reimpressão para corrigir folgas justas. O joystick ganhou mais espaço junto à tela, e os anéis brancos passaram a apoiar por inteiro na borda.
+- **Emergência:** a guarda fechou do lado do operador, para o corpo não acionar o botão quando o controle está pendurado. O botão continua sobrando acima da guarda, para ser batido com a mão.
+- **Calor do rádio:** o dissipador interno passa a tocar uma placa de alumínio na parede lateral, em vez de encostar só no plástico.
+- **Checagem de colisões:** como a checagem dentro do Fusion travava o programa, as malhas de mais de mil peças passaram a ser exportadas e cruzadas num script à parte, em poucos segundos.
 
 ## Pronto para imprimir
 
